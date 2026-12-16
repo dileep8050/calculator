@@ -69,7 +69,6 @@ pipeline {
                     </body>
                     </html>
                 """,
-                attachmentsPattern: 'target/extentReport/index.html',
                 from: 'dileepkumarbennavara@gmail.com'
             )
         }
