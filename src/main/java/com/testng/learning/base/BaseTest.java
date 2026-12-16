@@ -42,12 +42,8 @@ public class BaseTest {
             Long start = startTime.get();
 
             if (start != null) {
-                double duration =
-                        (System.nanoTime() - start) / 1_000_000_000.0;
-
-                TestLogger.logInfo(
-                        String.format("DURATION  : %.3f seconds", duration)
-                );
+                double duration = (System.nanoTime() - start) / 1_000_000_000.0;
+                TestLogger.logInfo(String.format("DURATION  : %.3f seconds", duration));
             }
 
             TestLogger.logInfo("CLEANUP   : Calculator reference cleared");

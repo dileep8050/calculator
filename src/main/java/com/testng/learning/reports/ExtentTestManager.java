@@ -5,8 +5,7 @@ import com.aventstack.extentreports.ExtentTest;
 
 public final class ExtentTestManager {
 
-    private static final ThreadLocal<ExtentTest> extentTest =
-            new ThreadLocal<>();
+    private static final ThreadLocal<ExtentTest> extentTest = new ThreadLocal<>();
 
     private ExtentTestManager() {
         // Prevent object creation
@@ -14,24 +13,16 @@ public final class ExtentTestManager {
 
     // Create a separate ExtentTest for each test invocation
     public static void createTest(String testName) {
-
-        ExtentTest test =
-                ExtentReportManager.getInstance().createTest(testName);
-
+        ExtentTest test = ExtentReportManager.getInstance().createTest(testName);
         extentTest.set(test);
     }
 
     // Get current thread's ExtentTest
     public static ExtentTest getTest() {
-
         ExtentTest test = extentTest.get();
-
         if (test == null) {
-            throw new IllegalStateException(
-                    "ExtentTest is not initialized for current thread"
-            );
+            throw new IllegalStateException("ExtentTest is not initialized for current thread");
         }
-
         return test;
     }
 
