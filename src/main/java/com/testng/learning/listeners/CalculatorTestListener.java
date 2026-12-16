@@ -18,6 +18,6 @@ public class CalculatorTestListener implements ISuiteListener {
         ExtentReportManager.flushReport();
 
         System.out.println("TEST SUITE FINISHED: " + suite.getName());
-        System.out.println("REPORT: test-output/ExtentReport.html");
+        System.out.println("REPORT : test-output/ExtentReport.html");
     }
 }
