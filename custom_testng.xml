@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+
+<suite name="Calculator Test Suite"
+       parallel="methods"
+       thread-count="3">
+
+    <listeners>
+        <listener class-name="com.testng.learning.listeners.CalculatorTestListener"/>
+    </listeners>
+
+    <test name="Calculator Unit Tests">
+
+        <classes>
+            <class name="com.testng.learning.tests.DivisionTest">
+                <methods>
+                    <include name="verifyDivision"/>
+                </methods>
+            </class>
+        </classes>
+
+    </test>
+
+</suite>

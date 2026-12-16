@@ -12,8 +12,10 @@ public class CalculatorTestRunner {
         TestNG testNG = new TestNG();
 
         testNG.setTestSuites(
-                List.of("testng.xml")
+                List.of("custom_testng.xml")
         );
+
+        testNG.setUseDefaultListeners(true);
 
         testNG.run();
     }
